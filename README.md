@@ -1,4 +1,4 @@
- Smart City Network Planner
+# Smart City Network Planner
 
 Java console application for a Data Structures Lab mini project.
 
